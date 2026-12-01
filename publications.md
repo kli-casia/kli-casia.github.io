@@ -50,21 +50,6 @@ title: Publications
   *SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027. (Corresponding Author)*      
   [ArXiv](https://arxiv.org/abs/2607.29561){: .btn}
 
-- **Learning to Destroy and Repair Local Optima in Multilinear Graph QUBO Optimization.**  
-  Yang Huang, Yifan Zhang, Kai Li, Jian Cheng.  
-  *Transactions on Machine Learning Research, 2026.*  
-  [Paper](https://openreview.net/forum?id=mwyTnQWtPa){: .btn}
-
-- **Large Language Model based Scientific Equation Discovery with Dual Reasoning from Data and Experience.**  
-  Runxiang Wang, Boxiao Wang, Kai Li, Yifan Zhang, Jian Cheng.     
-  *Machine Intelligence Research, 2026. (Corresponding Author)*     
-  [ArXiv](https://arxiv.org/abs/2506.04282){: .btn}
-
-- **Evolutionary Augmented Reinforcement Learning for Neural Combinatorial Optimization.**  
-  Shengda Gu, Kai Li, Junliang Xing, Yifan Zhang, Jian Cheng.  
-  *IEEE Transactions on Evolutionary Computation, 2026. (Corresponding Author)*  
-  [Paper](https://ieeexplore.ieee.org/document/11534307){: .btn}
-
 
 - **LLM-Based Scientific Equation Discovery via Physics-Informed Token-Regularized Policy Optimization.**  
   Boxiao Wang, Kai Li, Tianyi Liu, Chen Li, Junzhe Wang, Yifan Zhang, Jian Cheng.     
@@ -96,6 +81,22 @@ title: Publications
   Jiajun Zhang, Yuheng Jing, Zeyu Cui, Hao Zheng, Wentao Chen, Kaixin Li, Jiaxi Yang, Tianbao Xie, Zeyao Ma, Tianyi Bai, KaShun SHUM, Lei Zhang, Kai Li, Jian Cheng, Zilei Wang, Qiang Liu, Liang Wang, Junyang Lin, Binyuan Hui.    
   *International Conference on Machine Learning (ICML), 2026.*    
   [Paper](https://openreview.net/forum?id=lQMenSSNvW){: .btn}
+
+
+- **Learning to Destroy and Repair Local Optima in Multilinear Graph QUBO Optimization.**  
+  Yang Huang, Yifan Zhang, Kai Li, Jian Cheng.  
+  *Transactions on Machine Learning Research, 2026.*  
+  [Paper](https://openreview.net/forum?id=mwyTnQWtPa){: .btn}
+
+- **Large Language Model based Scientific Equation Discovery with Dual Reasoning from Data and Experience.**  
+  Runxiang Wang, Boxiao Wang, Kai Li, Yifan Zhang, Jian Cheng.     
+  *Machine Intelligence Research, 2026. (Corresponding Author)*     
+  [ArXiv](https://arxiv.org/abs/2506.04282){: .btn}
+
+- **Evolutionary Augmented Reinforcement Learning for Neural Combinatorial Optimization.**  
+  Shengda Gu, Kai Li, Junliang Xing, Yifan Zhang, Jian Cheng.  
+  *IEEE Transactions on Evolutionary Computation, 2026. (Corresponding Author)*  
+  [Paper](https://ieeexplore.ieee.org/document/11534307){: .btn}
 
 
 - **Towards Foresighted AI Cooperators with LLM-driven Decision-Time Planning.**  

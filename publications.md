@@ -51,7 +51,7 @@ title: Publications
   [ArXiv](https://arxiv.org/abs/2607.29561){: .btn}
 
 
-  - **ScenDroid: Benchmarking GUI Agents in Persistent, Time-Evolving Scenarios.**  
+- **ScenDroid: Benchmarking GUI Agents in Persistent, Time-Evolving Scenarios.**  
   Zhe Wu, Yongxin Kang, Dabin Sheng, Junliang Xing, Guokun Wu, Derek Yuen, Donglin Mo, Yuheng Jing, Kai Li, Weilin Luo, Kun Shao, Yuanchun Shi.  
   *AAAI Conference on Artificial Intelligence (AAAI), 2027.*  
   [Paper](){: .btn}

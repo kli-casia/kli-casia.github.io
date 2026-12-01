@@ -7,11 +7,6 @@ title: Publications
 **Preprints:**
 
 
-- **DrSR: LLM based Scientific Equation Discovery with Dual Reasoning from Data and Experience.**  
-  Runxiang Wang, Boxiao Wang, Kai Li, Yifan Zhang, Jian Cheng.     
-  *arXiv:2506.04282. (Corresponding Author)*     
-  [ArXiv](https://arxiv.org/abs/2506.04282){: .btn}
-
 - **When Good Equations Get Bad Scores: Improving Symbolic Regression Through Better Parameter Optimization.**  
   Boxiao Wang, Kai Li, Zhiwei Chen, Yang Huang, Runxiang Wang, Ziwen Zhang, Yifan Zhang, Jian Cheng.     
   *arXiv:2605.23272. (Corresponding Author)*     
@@ -60,6 +55,11 @@ title: Publications
   *Transactions on Machine Learning Research, 2026.*  
   [Paper](https://openreview.net/forum?id=mwyTnQWtPa){: .btn}
 
+- **Large Language Model based Scientific Equation Discovery with Dual Reasoning from Data and Experience.**  
+  Runxiang Wang, Boxiao Wang, Kai Li, Yifan Zhang, Jian Cheng.     
+  *Machine Intelligence Research, 2026. (Corresponding Author)*     
+  [ArXiv](https://arxiv.org/abs/2506.04282){: .btn}
+
 - **Evolutionary Augmented Reinforcement Learning for Neural Combinatorial Optimization.**  
   Shengda Gu, Kai Li, Junliang Xing, Yifan Zhang, Jian Cheng.  
   *IEEE Transactions on Evolutionary Computation, 2026. (Corresponding Author)*  
@@ -90,7 +90,6 @@ title: Publications
   Jinmin He, Kai Li, Xiaoyi Dong, Yifan Zang, Yuheng Jing, Yifan Zhang, Junliang Xing, Jian Cheng.    
   *International Conference on Machine Learning (ICML), 2026. (Corresponding Author)*    
   [Paper](https://openreview.net/forum?id=Jo7Mt1XbuQ){: .btn}
-
 
 
 - **Bringing Code ALIVE: Optimizing Interactive Frontend Mini-Games via Automated Play and Reinforcement Learning at Scale.**    

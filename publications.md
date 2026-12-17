@@ -13,10 +13,7 @@ title: Publications
   [ArXiv](https://arxiv.org/abs/2605.23272){: .btn}
 
 
-- **Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression.**  
-  Boxiao Wang, Kai Li, Yuheng Jing, Tianyi Liu, Chen Li, Yifan Zhang, Jian Cheng.    
-  *arXiv:2609.32597. (Corresponding Author)*     
-  [ArXiv](https://arxiv.org/abs/2609.32597){: .btn}
+
 
 
 - **AutoPref: Automatic Discovery of Task-Specific Preference Objectives for Neural Combinatorial Optimization.**  
@@ -30,10 +27,6 @@ title: Publications
   [ArXiv](https://arxiv.org/abs/2607.26490){: .btn}
 
 
-- **SPO: Discovering Adaptive Large Neighborhood Search Operators via Stackelberg Program Optimization.**  
-  Xinyi Ke, Kai Li, Junliang Xing, Yifan Zhang, Jian Cheng.     
-  *arXiv:2609.31179. (Corresponding Author)*     
-  [ArXiv](https://arxiv.org/abs/2609.31179){: .btn}
 
 - **EasyFoam: Skill-Oriented OpenFOAM Agents with Evidence-Driven Evolution.**  
   Peng Yin, Zhiwei Chen, Tianyi Liu, Chen Li, Kai Li, Jian Cheng.     
@@ -44,6 +37,19 @@ title: Publications
 
 
 **Recent Papers:**
+
+
+- **SPO: Discovering Adaptive Large Neighborhood Search Operators via Stackelberg Program Optimization.**  
+  Xinyi Ke, Kai Li, Junliang Xing, Yifan Zhang, Jian Cheng.     
+  *International Conference on Learning Representations (ICLR), 2027. (Corresponding Author)*     
+  [ArXiv](https://arxiv.org/abs/2609.31179){: .btn}
+
+
+- **Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression.**  
+  Boxiao Wang, Kai Li, Yuheng Jing, Tianyi Liu, Chen Li, Yifan Zhang, Jian Cheng.    
+  *International Conference on Learning Representations (ICLR), 2027. (Corresponding Author)*     
+  [ArXiv](https://arxiv.org/abs/2609.32597){: .btn}
+
 
 - **MOT-SR: Multi-Objective Tool-Augmented Scientific Equation Discovery with Large Language Models.**  
   Boxiao Wang, Runxiang Wang, Kai Li, Chongming Li, Zhiwei Chen, Yifan Zhang, Jian Cheng.     

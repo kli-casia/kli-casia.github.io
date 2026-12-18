@@ -48,7 +48,7 @@ title: Publications
   [ArXiv](https://arxiv.org/abs/2609.31179){: .btn}
 
 
-- **Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression.**  
+- **Not Every Term Adds New Structure: Sobolev Novelty for Scientific Equation Discovery.**  
   Boxiao Wang, Kai Li, Yuheng Jing, Tianyi Liu, Chen Li, Yifan Zhang, Jian Cheng.    
   *International Conference on Learning Representations (ICLR), 2027. (Corresponding Author)*     
   [ArXiv](https://arxiv.org/abs/2609.32597){: .btn}
